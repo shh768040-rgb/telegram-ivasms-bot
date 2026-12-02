@@ -24,8 +24,8 @@ class IvaSmsAPI:
         """Load IvaSms cookies from file"""
         try:
                 data = json.load(f)
-                self.cookies = {c['name']: c['value'] for c in data} if isinstance(data, list) else data
-            logger.info("✅ IvaSms cookies loaded successfully")
+                self.cookies = {c['name']:    c['value'] for c in data} if isinstance(data,   list) else data
+      logger.info("✅ IvaSms cookies loaded successfully")
             return True
         except FileNotFoundError:
             logger.error(f"❌ Cookies file not found: {self.cookies_path}")
